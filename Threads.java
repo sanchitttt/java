@@ -67,11 +67,16 @@ public class Threads {
     // For setting thread priority - Highest priority doesn't gurantee execution order
     emailService.setPriority(Thread.MAX_PRIORITY);
 
+    
+    
+    
     // Threads by implementing the Runnable interface
     RunnableService runnableService = new RunnableService();
     Thread t1 = new Thread(runnableService);
     t1.start();
 
+    
+    
     // Threads by implementing the Running interface through lambda functions
     Runnable runnableService2 = () -> {
       try {
